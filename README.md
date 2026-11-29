@@ -1,7 +1,7 @@
 # 📊 Proyecto Integrador: Arquitectura Data Mart y Pipeline ETL - Base de Datos Jardinería
 
 > **Asignatura:** Base de Datos II  
-> **Estudiante:** Yeremy Jesus Berdugo Valencia (Grupo 1)  
+> **Estudiante:** Yeremy Jesus Berdugo Valencia 
 > **Caso de Estudio:** Base de Datos Relacional y Analítica *Jardinería*  
 > **Motor DB:** MySQL Workbench 8.x  
 
